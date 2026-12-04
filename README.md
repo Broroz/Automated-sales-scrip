@@ -10,7 +10,7 @@ A Python script that automates the recording of sales: it saves the customer, co
 ## How to use it
 
 ```bash
-python [script-name].py
+python Autodates/Tidy_Data.py
 ```
 
 ## Requirements
